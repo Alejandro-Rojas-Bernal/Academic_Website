@@ -4,7 +4,8 @@ subtitle: "With [Ali Karimirad](https://alikarimirad.github.io)"
 authors:
 - Alejandro Rojas-Bernal
 - Ali Karimirad
-summary: We derive the second-order response of real GDP to microeconomic productivity shocks and changes in profit-generating and output-destroying wedges in distorted production networks. Our method addresses two common approximation errors: formulas derived around efficiency use the wrong statistics and contain bias even for small shocks, and first-order formulas around the distorted equilibrium miss the curvature that large shocks create. The output decomposition is nonparametric and has a closed form for CES economies. Using these closed forms allows us to implement our nonlinear approximation to the U.S. industrial network by identifying sector-specific elasticities of substitution. Over 1997--2024, the second-order effect on TFP growth is negative in every year, driven mainly by markups, concentrated in years with large shocks, and accumulates to 1.4 percentage points of growth. Simulations disciplined by stochastic laws of motion for industrial shocks show that the nonlinear correction is almost always negative.
+summary: |-
+  We derive the second-order response of real GDP to microeconomic productivity shocks and changes in profit-generating and output-destroying wedges in distorted production networks. Our method addresses two common approximation errors: formulas derived around efficiency use the wrong statistics and contain bias even for small shocks, and first-order formulas around the distorted equilibrium miss the curvature that large shocks create. The output decomposition is nonparametric and has a closed form for CES economies. Using these closed forms allows us to implement our nonlinear approximation to the U.S. industrial network by identifying sector-specific elasticities of substitution. Over 1997--2024, the second-order effect on TFP growth is negative in every year, driven mainly by markups, concentrated in years with large shocks, and accumulates to 1.4 percentage points of growth. Simulations disciplined by stochastic laws of motion for industrial shocks show that the nonlinear correction is almost always negative.
 
   * **`2025`**
 
@@ -12,7 +13,7 @@ summary: We derive the second-order response of real GDP to microeconomic produc
 
   * **`2026`**
 
-  * Midwest Macro Fall Metting at Texas Tech University — Lubbock, Texas
+  * Midwest Macro Fall Meeting at Texas Tech University — Lubbock, Texas
 
 tags:
   - Production Networks
