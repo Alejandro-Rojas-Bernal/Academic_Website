@@ -41,7 +41,7 @@ links:
     url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7859383
 url_code: ''
 url_pdf: ''
-url_slides: ''
+url_slides: uploads/NADE-Slides.pdf
 url_video: ''
 
 ---
