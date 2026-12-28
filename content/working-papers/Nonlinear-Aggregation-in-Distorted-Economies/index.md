@@ -42,7 +42,7 @@ links:
 url_code: ''
 url_pdf: ''
 url_slides: uploads/NADE-Slides.pdf
-url_video: uploads/Nonlinear_Aggregation_Explained.mp4
+url_video: uploads/The_Nonlinear_Economy.mp4
 
 ---
 
